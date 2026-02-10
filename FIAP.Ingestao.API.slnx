@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="FIAP.Ingestao.API/FIAP.Ingestao.API.csproj" />
+  <Project Path="FIAP.Ingestao.Application/FIAP.Ingestao.Application.csproj" />
+  <Project Path="FIAP.Ingestao.Domain/FIAP.Ingestao.Domain.csproj" />
+  <Project Path="FIAP.Ingestao.Infrastructure/FIAP.Ingestao.Infrastructure.csproj" />
+  <Project Path="FIAP.Ingestao.UnitTests/FIAP.Ingestao.UnitTests.csproj" />
+</Solution>

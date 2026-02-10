@@ -1,0 +1,6 @@
+@FIAP.Ingestao.API_HostAddress = http://localhost:5157
+
+GET {{FIAP.Ingestao.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
